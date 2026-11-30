@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سياسة الخصوصية — حوت السوق</title>
+<meta name="description" content="سياسة خصوصية تطبيق حوت السوق (com.houtalsouq.app).">
+<style>
+  :root{
+    --ground:#f6f7f9; --surface:#fff; --ink:#15191d; --soft:#4a555e;
+    --faint:#6f7c85; --rule:#dde3e7; --accent:#0b6360; --accent-bg:#e3efee;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      --ground:#0f1315; --surface:#171d20; --ink:#e7edef; --soft:#a9b7bc;
+      --faint:#7d8c92; --rule:#2a3337; --accent:#5fcfc6; --accent-bg:#123130;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; padding:0 20px 80px; background:var(--ground); color:var(--ink);
+    font-family:"IBM Plex Sans Arabic","Noto Sans Arabic",system-ui,"Segoe UI",Tahoma,sans-serif;
+    font-size:17px; line-height:1.85; -webkit-text-size-adjust:100%;
+  }
+  .wrap{max-width:780px;margin:0 auto}
+  header{padding:52px 0 22px;border-bottom:2px solid var(--ink);margin-bottom:32px}
+  h1{font-size:clamp(26px,5vw,36px);line-height:1.25;margin:0 0 14px;letter-spacing:-.01em}
+  .sub{color:var(--soft);margin:0 0 18px}
+  .facts{display:grid;gap:4px;font-size:14.5px;color:var(--faint)}
+  .facts b{color:var(--soft);font-weight:600}
+  h2{font-size:22px;margin:44px 0 12px;padding-bottom:8px;border-bottom:1px solid var(--rule);line-height:1.35}
+  h3{font-size:17.5px;margin:28px 0 8px;color:var(--ink)}
+  p{margin:0 0 14px}
+  ul{margin:0 0 16px;padding-inline-start:22px}
+  li{margin-bottom:7px}
+  a{color:var(--accent);text-underline-offset:3px;overflow-wrap:anywhere}
+  code{background:var(--accent-bg);border-radius:4px;padding:.1em .4em;font-size:.86em;
+       font-family:ui-monospace,SFMono-Regular,Menlo,monospace;direction:ltr;unicode-bidi:isolate}
+  .note{background:var(--surface);border:1px solid var(--rule);border-inline-start:4px solid var(--accent);
+        border-radius:0 8px 8px 0;padding:14px 16px;margin:0 0 18px}
+  .note p:last-child{margin-bottom:0}
+  .tablewrap{overflow-x:auto;border:1px solid var(--rule);border-radius:8px;background:var(--surface);margin:0 0 18px}
+  table{border-collapse:collapse;width:100%;font-size:15px}
+  th,td{text-align:start;padding:11px 13px;border-bottom:1px solid var(--rule);vertical-align:top;line-height:1.6}
+  thead th{background:var(--accent-bg);color:var(--accent);font-size:13.5px;font-weight:700;white-space:nowrap}
+  tbody tr:last-child td{border-bottom:0}
+  .jump{display:inline-block;margin-top:10px;font-weight:600}
+  footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--rule);color:var(--faint);font-size:14.5px}
+</style>
+</head>
+<body>
+<!-- مولّد من docs/PRIVACY_POLICY.md بـ tool/build_privacy_html.py — لا تعدّله يدوياً. -->
+<div class="wrap">
+
+<header>
+  <h1>سياسة الخصوصية — حوت السوق</h1>
+  <p class="sub">هذي الصفحة تشرح البيانات التي يجمعها تطبيق «حوت السوق»، ولماذا، وأين تُخزَّن، وكيف تحذفها.</p>
+  <div class="facts">
+    <span><b>آخر تحديث:</b> 30 نوفمبر 2026 (الإصدار 2.0 — التصميم الجديد)</span>
+    <span><b>المطوّر:</b> Yusef fuad</span>
+    <span><b>بريد التواصل:</b> <a href="mailto:yousef.f.2016@hotmail.com">yousef.f.2016@hotmail.com</a></span>
+    <span><b>التطبيق:</b> حوت السوق — <code>com.houtalsouq.app</code> على Google Play</span>
+  </div>
+  <a class="jump" href="#deletion">↓ طلب حذف البيانات — Data Deletion Request</a>
+</header>
+
+<h2>١. الخلاصة في سطور</h2>
+
+<ul>
+<li><strong>لا نطلب منك بريداً ولا رقم هاتف ولا كلمة مرور.</strong> لا توجد شاشة تسجيل. الاسم الوحيد الذي قد تكتبه <strong>اختياري</strong> ويظهر على شهاداتك (القسم ٢.٢).</li>
+<li><strong>لا نجمع موقعك الجغرافي.</strong> التطبيق لا يطلب إذن الموقع.</li>
+<li><strong>لا نستخدم نظام تحليلات استخدام خاصاً بنا.</strong> تقدّمك في التعلّم يُنسخ احتياطياً على خوادمنا (القسم ٢.٢)، والإعلانات من Google AdMob (القسم ٣).</li>
+<li><strong>الإعلانات:</strong> مكافِئة تختار أنت مشاهدتها، وبينية <strong>محدودة</strong> بين الدروس فقط — ولا إعلان لمشتركي «حوت برو» (القسم ٤).</li>
+<li><strong>تحذف تقدّمك من داخل التطبيق</strong> (الإعدادات ← «حذف بياناتي»)، وتطلب حذف حسابك كاملاً من خوادمنا بالبريد (القسم ٧).</li>
+</ul>
+
+<h2>٢. البيانات التي نجمعها نحن</h2>
+
+<h3>٢.١ معرّف الجهاز وحساب الضيف</h3>
+
+<p>التطبيق ينشئ لك <strong>حساب ضيف مجهول الهوية</strong> تلقائياً عند أول تشغيل، دون أن نطلب منك بريداً أو رقم هاتف أو كلمة مرور. لهذا الحساب معرّف رقمي عشوائي (UUID) لا يحمل اسمك.</p>
+
+<p>ولتستعيد تقدّمك إذا حذفت التطبيق وأعدت تثبيته، نحفظ:</p>
+
+<div class="tablewrap"><table>
+<thead><tr><th>ما يُحفظ</th><th>ما هو</th><th>لماذا</th></tr></thead>
+<tbody>
+<tr><td>معرّف الجهاز</td><td><code>Android ID</code> — معرّف يمنحه نظام أندرويد لتطبيقنا على جهازك</td><td>ربط جهازك بحسابك لاسترجاعه بعد إعادة التثبيت</td></tr>
+<tr><td>عنوان داخلي مشتق</td><td>نصّ مثل <code>d-xxxxxxxx@guest.hawamir.internal</code>، مولّد آلياً من معرّف الجهاز</td><td>آلية تقنية لاستعادة الجلسة — <strong>ليس بريداً حقيقياً، ولا يصل إليه بريد، ولا يُعرض لك</strong></td></tr>
+</tbody></table></div>
+
+<p>⚠️ <strong>معرّف الجهاز لا يُشارك مع أحد</strong> ولا يُستعمل في الإعلانات، ولا يُعرض في التطبيق. ويتغيّر عند إعادة ضبط المصنع.</p>
+
+<h3>٢.٢ تقدّمك في التعلّم</h3>
+
+<p>نحفظ نسخة احتياطية من تقدّمك على خوادمنا حتى لا تفقده:</p>
+
+<ul>
+<li>الخبرة والرتبة، والدروس والمناطق المكتملة، واللؤلؤ والقلوب والأصداف</li>
+<li>السلسلة اليومية، و«تيار اليوم»، ومهمات اليوم والألغاز المحلولة</li>
+<li><strong>دفتر الأخطاء</strong>: الأسئلة التي أخطأت فيها (من محتوى التطبيق) ومواعيد مراجعتها</li>
+<li>الشهادات: ما فتحته منها، وتقدّمك فيها، وتاريخ نجاحك ونسبتك</li>
+<li>إجاباتك في الترحيب: هدفك من التعلّم، وما فتحه اختبار تحديد المستوى</li>
+<li>عدّادات إحصائية لملفك (عدد الغوصات، الغوصات بلا خطأ، الفخاخ المكتشفة)</li>
+<li>عدّادات الإعلانات اليومية (لتطبيق حدودها — القسم ٤)</li>
+<li><strong>الاسم الذي تكتبه — اختياري</strong>: تكتبه في الترحيب أو قبل مشاركة شهادتك، ويظهر على الشهادة. لا تكتب فيه إلا ما ترضى بظهوره (حتى ٢٠–٢٨ حرفاً).</li>
+</ul>
+
+<p>⚠️ لا يوجد في التطبيق حقل نصّ حرّ غير هذا الاسم: لا تعليقات ولا رسائل.</p>
+
+<p><strong>ولمشتركي «حوت برو» فقط — سجلّ لؤلؤ الاشتراك:</strong> لكل شهر أو سنة دفعتها، صفّ واحد فيه: معرّف حسابك لدينا، ومعرّف المنتج (شهري أو سنوي)، ونوع الحدث (أول دفعة أو تجديد)، وتاريخ الدفع، وعدد اللؤلؤ الممنوح. يصلنا من RevenueCat (القسم ٣.٢)، ونحفظه لنضيف لؤلؤك <strong>مرة واحدة</strong> لكل فترة مدفوعة. <strong>لا يصلنا فيه أي مبلغ ولا بيانات دفع</strong>، ولا شيء خلال الفترة المجانية.</p>
+
+<h3>٢.٣ ما يُحفظ على جهازك فقط</h3>
+
+<p>إعدادات الموسيقى والمؤثرات والاهتزاز وتقليل الحركة، والتذكير اليومي ووقته، وهدفك اليومي، ومفتاح «إعلانات مخصّصة». <strong>لا تغادر جهازك.</strong></p>
+
+<p>والتذكير اليومي وتذكير نهاية التجربة المجانية <strong>إشعارات محلية</strong> يجدولها جهازك — لا تمرّ بخوادمنا ولا بأي طرف ثالث.</p>
+
+<h3>٢.٤ ما لا نجمعه</h3>
+
+<p><strong>لا نجمع ولا نطلب ولا نستطيع الوصول إلى:</strong> بريدك الإلكتروني · رقم هاتفك · موقعك الجغرافي · جهات اتصالك · صورك أو ملفاتك · رسائلك · سجل مكالماتك · الميكروفون أو الكاميرا · بيانات صحّية · بيانات بطاقتك المصرفية · سجل التصفّح خارج التطبيق.</p>
+
+<h2>٣. البيانات التي تعالجها الخدمات التي نستعملها</h2>
+
+<h3>٣.١ Supabase — تخزين الحساب والتقدّم</h3>
+
+<p>مزوّد قاعدة البيانات والمصادقة. تُخزَّن بياناتك على خوادمه في <strong>أيرلندا (الاتحاد الأوروبي)</strong>.</p>
+
+<ul>
+<li><strong>ما يصله:</strong> معرّف حسابك، معرّف جهازك، نسخة تقدّمك (القسم ٢.٢)، وعنوان IP كجزء طبيعي من أي اتصال شبكي (لأمن الخدمة، ولا نحتفظ به في جداولنا).</li>
+<li><strong>الحماية:</strong> سياسات وصول على مستوى الصفّ (RLS) — كل حساب يرى بياناته فقط.</li>
+<li>سياسة خصوصية Supabase: <a href="https://supabase.com/privacy">https://supabase.com/privacy</a></li>
+</ul>
+
+<h3>٣.٢ RevenueCat — إدارة الاشتراك</h3>
+
+<p>يتحقّق من اشتراكك في «حوت برو» (شهري أو سنوي بفترة مجانية) أو شرائك الدائم السابق، ويحفظ حالته.</p>
+
+<ul>
+<li><strong>ما يصله:</strong> معرّف حسابك لدينا (UUID)، ومعرّف المنتج، وتواريخ الشراء والتجديد وانتهاء الفترة المجانية، ومعلومات تقنية عن الجهاز.</li>
+<li><strong>ما يرسله إلينا:</strong> إشعاراً عند كل دفعة أو تجديد (معرّف حسابك، المنتج، نوع الحدث، تاريخه) — نحفظ منه سجلّ لؤلؤ الاشتراك (القسم ٢.٢) فقط.</li>
+<li>⚠️ <strong>لا يصله ولا يصلنا</strong> رقم بطاقتك ولا أي بيانات دفع — تعالجها Google Play.</li>
+<li>سياسة خصوصية RevenueCat: <a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a></li>
+</ul>
+
+<h3>٣.٣ Google Play Billing — الدفع</h3>
+
+<p>الشراء والتجديد والإلغاء تتم داخل Google Play. نتلقّى حالة الاشتراك فقط. سياسة خصوصية Google: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+
+<h3>٣.٤ Google AdMob ونموذج الموافقة (UMP)</h3>
+
+<p>مزوّد الإعلانات <strong>الوحيد</strong> في التطبيق.</p>
+
+<ul>
+<li><strong>ما قد يعالجه:</strong> معرّف الإعلانات بجهازك (Advertising ID) — <strong>إن سمحت بالإعلانات المخصّصة</strong>، ومعلومات تقنية عن الجهاز، وعنوان IP وما يُشتقّ منه من موقع تقريبي، وتفاعلك مع الإعلان، وبيانات تشخيصية.</li>
+<li>يبدأ القياس <strong>بعد</strong> موافقتك حيث تُشترط، لا عند فتح التطبيق.</li>
+<li>سياسة Google للإعلانات: <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a></li>
+</ul>
+
+<h2>٤. الإعلانات والموافقة</h2>
+
+<h3>٤.١ أنواع الإعلانات</h3>
+
+<ul>
+<li><strong>مكافِئة — اختيارية:</strong> تشاهدها أنت مقابل قلب أو لؤلؤ، بحدّ يومي. والمكافأة تُمنح فقط حين تؤكّد Google أنّك أكملت الإعلان.</li>
+<li><strong>بينية — محدودة:</strong> بعد شاشة نتيجة الدرس فقط، كل ثلاثة دروس، وأربعة في اليوم على الأكثر، وبينها ثلاث دقائق على الأقل. <strong>ولا تظهر أبداً:</strong> داخل درس، أو في اختبار شهادة، أو في معركة زعيم، أو بعد خسارة آخر قلب، أو بعد ترقية رتبة، أو في أول يومين من التثبيت، أو لمشتركي «حوت برو».</li>
+<li>لا إعلانات فتح ولا لافتات.</li>
+</ul>
+
+<h3>٤.٢ الإعلانات المخصّصة وغير المخصّصة</h3>
+
+<p>إن كنت في <strong>المنطقة الاقتصادية الأوروبية أو المملكة المتحدة</strong> (أو منطقة أخرى تشترط ذلك)، يعرض عليك نموذج موافقة Google قبل أي إعلان، وتغيّر قرارك لاحقاً من <strong>الإعدادات ← الخصوصية والإعلانات</strong>.</p>
+
+<p>وفي كل مكان: مفتاح <strong>«إعلانات مخصّصة»</strong> في الإعدادات — إذا أطفأته تظهر لك <strong>إعلانات عامّة غير مخصّصة</strong> بنفس العدد، ولا تفقد أي ميزة.</p>
+
+<p>ويمكنك أيضاً إعادة ضبط معرّف الإعلانات أو حذفه من إعدادات جهازك: <strong>الإعدادات ← Google ← الإعلانات</strong>.</p>
+
+<h3>٤.٣ خصوصية الأطفال</h3>
+
+<p><strong>التطبيق ليس موجّهاً للأطفال دون ١٣ سنة</strong> ولا نجمع عن قصد بياناتهم. إن تبيّن لنا أننا حصلنا على بيانات طفل، حذفناها فوراً — راسلنا على بريد التواصل أعلاه.</p>
+
+<h2>٥. لماذا نعالج هذي البيانات</h2>
+
+<div class="tablewrap"><table>
+<thead><tr><th>الغرض</th><th>ما يُستعمل فيه</th></tr></thead>
+<tbody>
+<tr><td><strong>تشغيل التطبيق</strong></td><td>حساب الضيف، معرّف الجهاز</td></tr>
+<tr><td><strong>حفظ تقدّمك واسترجاعه</strong></td><td>نسخة التقدّم، معرّف الجهاز</td></tr>
+<tr><td><strong>عرض اسمك على شهادتك</strong></td><td>الاسم الاختياري</td></tr>
+<tr><td><strong>تفعيل الاشتراك واستعادته</strong></td><td>معرّف الحساب، حالة الاشتراك</td></tr>
+<tr><td><strong>تذكيرك قبل نهاية الفترة المجانية</strong></td><td>تاريخ انتهائها (إشعار محلي)</td></tr>
+<tr><td><strong>منح لؤلؤ الاشتراك مرة واحدة لكل فترة مدفوعة</strong></td><td>سجلّ لؤلؤ الاشتراك</td></tr>
+<tr><td><strong>عرض الإعلانات وتطبيق حدودها</strong></td><td>معرّف الإعلانات (بموافقتك)، بيانات الجهاز، عدّادات الإعلانات</td></tr>
+<tr><td><strong>منع الاحتيال الإعلاني وقياس الأداء</strong></td><td>أحداث الإعلان لدى Google</td></tr>
+</tbody></table></div>
+
+<p><strong>لا نبيع بياناتك</strong>، ولا نستعملها لتسويق خارج التطبيق.</p>
+
+<h2>٦. مدّة الاحتفاظ</h2>
+
+<ul>
+<li><strong>بياناتك على جهازك:</strong> تبقى ما دام التطبيق مثبَّتاً، وتُمحى حين تحذف التطبيق أو تضغط «حذف بياناتي».</li>
+<li><strong>نسخة تقدّمك على خوادمنا:</strong> تُستبدل بنسخة فارغة حين تضغط «حذف بياناتي».</li>
+<li><strong>سجلّ لؤلؤ الاشتراك:</strong> يبقى ما بقي حسابك (فبعد «حذف بياناتي» يعود لك لؤلؤ ما دفعته)، ويُحذف مع حسابك عند طلب الحذف (القسم ٧).</li>
+<li><strong>حسابك المجهول ومعرّف جهازك على خوادمنا:</strong> يبقيان إلى أن ننفّذ طلب حذف تُرسله بالبريد (القسم ٧). لا حذف تلقائي بمرور الوقت.</li>
+<li><strong>بيانات مزوّدي الإعلانات والدفع:</strong> تخضع لمدد الاحتفاظ لدى تلك الجهات.</li>
+</ul>
+
+<h2 id="deletion">٧. حذف البيانات — Data Deletion</h2>
+
+<h3>٧.١ من داخل التطبيق: «حذف بياناتي»</h3>
+
+<p><strong>ملفي ← الإعدادات (رمز الترس) ← «حذف بياناتي»</strong> ثم اضغط مرة ثانية للتأكيد.</p>
+
+<p>يمحو تقدّمك من جهازك، ويستبدل نسخته على خوادمنا بنسخة فارغة، ويعيدك إلى البداية كأول تشغيل. <strong>لا يُلغي اشتراكك</strong> — الإلغاء من إعدادات Google Play.</p>
+
+<h3>٧.٢ حذف حسابك كاملاً من خوادمنا — بالبريد</h3>
+
+<p><strong>راسلنا على <a href="mailto:yousef.f.2016@hotmail.com">yousef.f.2016@hotmail.com</a></strong><br>
+<strong>وعنوان الرسالة: «طلب حذف بيانات».</strong></p>
+
+<p>وضع في الرسالة <strong>معرّف الدعم</strong> الخاص بك:</p>
+
+<div class="note"><p><strong>أين تجده:</strong> <strong>ملفي ← الإعدادات ← «معرّف الدعم»</strong> — اضغطه فيُنسخ، ثم ألصقه في رسالتك.</p></div>
+
+<p>⚠️ <strong>ولا نطلب أكثر من ذلك.</strong> لا اسمك، ولا هويتك، ولا أي بيان لا نحتاجه. ومعرّف الدعم لا يمنح أحداً الدخول إلى حسابك، فإرساله بالبريد آمن.</p>
+
+<p>وإن تعذّر عليك فتح التطبيق، راسلنا واشرح حالتك — لكن بلا معرّف الدعم قد لا نتمكّن من تمييز بياناتك، وسنخبرك بذلك صراحةً بدل أن نحذف بيانات غيرك.</p>
+
+<h3>٧.٣ ما نحذفه نحن</h3>
+
+<p>حسابك المجهول وكل جلساته · <strong>معرّف جهازك</strong> والعنوان الداخلي المشتقّ منه · نسخة تقدّمك وسجلّ لؤلؤ الاشتراك وكل الجداول المرتبطة بحسابك. الحذف نهائي.</p>
+
+<h3>٧.٤ ما يبقى خارج أيدينا</h3>
+
+<ul>
+<li><strong>إيصالات الشراء والاشتراك</strong> لدى Google Play وRevenueCat — تحتفظ بها تلك الجهات لأغراض محاسبية ولمعالجة النزاعات والاسترداد.</li>
+<li><strong>سجلات الإعلانات</strong> لدى Google — مرتبطة بمعرّف الإعلانات لا بحسابك عندنا، وتتحكّم بها من <strong>إعدادات جهازك ← Google ← الإعلانات</strong>.</li>
+</ul>
+
+<h2>٨. أمن البيانات</h2>
+
+<ul>
+<li><strong>كل اتصالات التطبيق مشفّرة (HTTPS/TLS)</strong>، والتطبيق يمنع أي اتصال غير مشفّر (<code>usesCleartextTraffic=&quot;false&quot;</code>).</li>
+<li>سياسات وصول صارمة على قاعدة البيانات (RLS) تمنع أي حساب من رؤية بيانات حساب آخر.</li>
+<li>النسخ الاحتياطي التلقائي لنظام أندرويد معطّل للتطبيق، فلا تنتقل جلسة حسابك إلى أجهزة أخرى عبر نسخ النظام.</li>
+</ul>
+
+<p>لا يوجد نظام آمن بالمطلق، لكننا نطبّق ما تقتضيه الممارسات المعتادة.</p>
+
+<h2>٩. حقوقك</h2>
+
+<p>بحسب مكانك، قد يكون لك حقّ الوصول إلى بياناتك، وتصحيحها، وحذفها، والاعتراض على معالجتها، وسحب موافقتك، ونقل بياناتك.</p>
+
+<ul>
+<li><strong>الحذف</strong>: من التطبيق أو بالبريد (القسم ٧).</li>
+<li><strong>سحب موافقة الإعلانات المخصّصة</strong>: من الإعدادات في أي وقت (القسم ٤.٢).</li>
+<li>لأي طلب آخر، راسلنا على <strong><a href="mailto:yousef.f.2016@hotmail.com">yousef.f.2016@hotmail.com</a></strong> وسنردّ خلال ٣٠ يوماً.</li>
+</ul>
+
+<p><strong>نقل البيانات دولياً:</strong> بياناتك تُخزَّن في أيرلندا (الاتحاد الأوروبي). وقد تعالج Google وRevenueCat بيانات في دول أخرى وفق سياساتهما.</p>
+
+<h2>١٠. تغييرات على هذي السياسة</h2>
+
+<p>قد نحدّث هذه السياسة من وقت لآخر، ويظهر تاريخ آخر تحديث أعلى الصفحة. وإذا استلزم أي تغيير موافقتك وفق الأنظمة المعمول بها، فسنطلبها منك.</p>
+
+<h2>١١. تواصل معنا</h2>
+
+<p><strong>البريد:</strong> <a href="mailto:yousef.f.2016@hotmail.com">yousef.f.2016@hotmail.com</a> <strong>المطوّر:</strong> Yusef fuad</p>
+
+</div>
+</body>
+</html>
